@@ -17,7 +17,8 @@ ASICs are purpose-built chips tailored for specific applications. Unlike general
 > ⚠️ Not suitable for frequent upgrades  
 > ⚠️ Bugs after tape-out are costly
 
-![Complex ASIC Design](https://github.com/abdelazeem201/ASIC-Physical-Design-Roadmap/blob/main/Figures/Fig.%20Complex%20ASIC%20Design.jpeg)
+![Complex ASIC Design](https://github.com/abdelazeem201/ASIC-Physical-Design-Roadmap/blob/main/Figur
+es/Fig.%20Complex%20ASIC%20Design.jpeg)
 ---
 
 # 📌 Why This Roadmap?
