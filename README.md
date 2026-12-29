@@ -200,6 +200,7 @@ The aim of this roadmap is to provide aspiring ASIC and Digital IC designers a c
 - [GTKWave](http://gtkwave.sourceforge.net/) - GTKWave is a fully featured GTK+ based wave viewer.
 - [OpenROAD](https://theopenroadproject.org/) 💬[Doc](https://openroad.readthedocs.io/en/latest/main/README.html) 📍[Github](https://github.com/The-OpenROAD-Project/OpenROAD)![stars](https://img.shields.io/github/stars/The-OpenROAD-Project/OpenROAD) - An RTL-to-GDS Flow
 - [WireWitness](https://github.com/nazeeh111/WireWitness) 📍[Github](https://github.com/nazeeh111/WireWitness)![stars](https://img.shields.io/github/stars/nazeeh111/WireWitness) - Compiles FPGA debug monitors from RTL and a Boolean event, picks the cheapest signals that settle the question, and exports synthesizable SystemVerilog.
+- [GateMeld](https://gatemeld.com/) 📍[Github](https://github.com/SiD4422/gatemeld)![stars](https://img.shields.io/github/stars/SiD4422/gatemeld) - Zero-login browser & offline PWA digital logic simulator, 2-5 variable K-Map solver, 40 interactive challenges, and Verilog/SystemVerilog/VHDL testbench generator.
 - More information about hardware dv tools on [Awesome Open Hardware Verification - Tools](https://github.com/ben-marshall/awesome-open-hardware-verification#Tools) and [Awesome HWD Tools](https://github.com/TM90/awesome-hwd-tools)
 
 
